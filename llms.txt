@@ -1,0 +1,15 @@
+# Vestfold Autogass AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Barkåker
+- E-post: info@vestfoldautogass.no
+- Telefon: 930 32 091
+
+## Tjenester
+
+- Autogass og propan: Service og kontroll av LPG-anlegg i bil, og montering og service av propantanker i bobil.
+- Service og verksted: Aircondition, kupérens, ryggekamera, forstillingskontroll, EU-kontroll og vanlig service og reparasjon.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).

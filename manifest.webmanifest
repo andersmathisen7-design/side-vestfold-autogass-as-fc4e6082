@@ -1,0 +1,25 @@
+{
+  "name": "Vestfold Autogass AS",
+  "short_name": "Vestfold",
+  "description": "Bilverksted i Barkåker for LPG og autogass, propan i bobil, aircondition, kupérens, EU-kontroll og vanlig service og reparasjon.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c2410c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
